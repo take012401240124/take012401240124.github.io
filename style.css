@@ -10,6 +10,17 @@
 
 * { box-sizing: border-box; }
 
+.langnav {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0.5rem 1.1rem 0;
+  text-align: right;
+  font-size: 0.9rem;
+  color: #55604c;
+}
+
+.langnav a { color: var(--sea); }
+
 body {
   margin: 0;
   font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans",
