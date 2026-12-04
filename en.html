@@ -37,6 +37,7 @@
 
 <section>
   <h2>News</h2>
+  <p>December 5, 2026: PC edition v0.11 is out — flood mode, faster containment of fast first strikes, fingerprint-verified update downloads, and shield packing. A free trial edition is available too. See the BOOTH product pages for details.</p>
   <p>December 4, 2026: A Microsoft Store edition of the PC version is in preparation. Developer registration and the app name reservation are complete, and the app will now be submitted for certification. Once released, the Store edition will install without unknown-publisher warnings. The BOOTH edition remains on sale as before.</p>
 </section>
 
@@ -77,7 +78,7 @@
 <section>
   <h2>Verification &amp; Fingerprints</h2>
   <p>Before release, every distributed file is scanned on VirusTotal (a service that checks a file with antivirus engines from around the world) and the results and the file's fingerprint (SHA-256) are published. If the fingerprint of the file you downloaded matches, you can be sure it is the genuine file, unchanged on the way.</p>
-  <p class="note">Checked on December 5, 2026 (current versions: PC v0.10 / Android v2.85)</p>
+  <p class="note">Checked on December 5, 2026 (current versions: PC v0.11 / Android v2.85)</p>
   <table class="fingerprints">
     <tr><th>File</th><th>Result</th><th>SHA-256</th></tr>
     <tr>
@@ -86,22 +87,22 @@
       <td><code class="hash">c196b8f68cffe4320f02041e43350658255ca45c224cf760e30af1a30559175a</code></td>
     </tr>
     <tr>
-      <td>PC edition, Linux (v0.10)<br>circulation-firewall-pc-linux-v0.10.zip</td>
-      <td>0 detections (of 65 engines)</td>
-      <td><code class="hash">5e08d1a92d947d26366958fc8522fcab4b65edae06b53d9dba6dd7dc9150de75</code></td>
+      <td>PC edition, Linux (v0.11)<br>circulation-firewall-pc-linux-v0.11.zip</td>
+      <td>0 detections (of 64 engines)</td>
+      <td><code class="hash">519b489ace86dda01209875ea36b434f61ca32f91a9b3fecdb7de35c209a6a73</code></td>
     </tr>
     <tr>
-      <td>PC edition, Windows (v0.10)<br>circulation-firewall-pc-windows-v0.10.zip</td>
-      <td>1 detection (of 66 engines, Zillya only)</td>
-      <td><code class="hash">73ce78e1c9beaa708c5e7629eada72672ae7ed69ffe876d17f67d53e82c363fd</code></td>
+      <td>PC edition, Windows (v0.11)<br>circulation-firewall-pc-windows-v0.11.zip</td>
+      <td>0 detections (of 64 engines)</td>
+      <td><code class="hash">739a95599148d5c5b868f1dcb24ae8b4497b5cb81b5a3538420351bb7fd9ee7b</code></td>
     </tr>
     <tr>
-      <td>PC edition, Mac (v0.10)<br>circulation-firewall-pc-mac-v0.10.zip</td>
-      <td>0 detections (of 65 engines)</td>
-      <td><code class="hash">f3b8b28357f274fe1742c6da92d510f73610b39ce675507f2a87f96c5c48f37d</code></td>
+      <td>PC edition, Mac (v0.11)<br>circulation-firewall-pc-mac-v0.11.zip</td>
+      <td>0 detections (of 66 engines)</td>
+      <td><code class="hash">37060e7de4545cf6adfa6bc54303579a353027457813f108c9dc950f3665df44</code></td>
     </tr>
   </table>
-  <p class="note">The single Windows detection is believed to be a false positive that over-sensitively flags unsigned executables. Fingerprints and result-page links for the other files, including the free trials, are listed on each product's BOOTH page.</p>
+  <p class="note">The Windows executable on its own is flagged by 2 of 69 engines (SecureAge / Skyhigh); the zip as distributed has 0 detections. This is believed to be a false positive on an unsigned, personally developed executable (built with PyInstaller), and false-positive reports are being filed with the vendors. Fingerprints and result-page links for the other files, including the free trials, are listed on each product's BOOTH page.</p>
 </section>
 
 <section>
