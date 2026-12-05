@@ -34,6 +34,8 @@
 
 <section>
   <h2>お知らせ</h2>
+  <p>2026年12月6日：PC版 v0.13 と Android版 v2.90 を公開しました。見張りの「目」が、籠目・ペンローズ・カイロ・アインシュタインの4種の編み目で兆しを重ねて見るようになり、群れで押し寄せる攻撃を取りこぼしにくくなりました。Android版には形違い「白龍・雪舞い」も加わりました。年末セール半額中（12月31日まで）。無料お試し版もあります。くわしくは BOOTH の商品ページをご覧ください。</p>
+  <p>2026年12月6日：PC版 v0.12 を公開しました。兆しと兆しを結ぶ「網」、怪しいファイルを袋に分けて隔離する「クリーン作戦」、龍の知恵の札500枚が入りました。年末セール半額中（12月31日まで）。無料お試し版もあります。くわしくは BOOTH の商品ページをご覧ください。</p>
   <p>2026年12月5日：PC版 v0.11 を公開しました。増水モード、速い初撃への備えの高速化、指紋で確かめる更新の受け取り、盾の荷造りが入りました。無料お試し版もあります。くわしくは BOOTH の商品ページをご覧ください。</p>
   <p>2026年12月4日：PC版の Microsoft Store 版を準備中です。開発者登録と名前の予約が済み、これから審査に出します。Store 版が出たら、警告なしでそのまま入れられるようになります。BOOTH 版は今まで通り販売中です。</p>
 </section>
@@ -75,31 +77,31 @@
 <section>
   <h2>検証と指紋</h2>
   <p>配布しているファイルは、公開前に VirusTotal（世界中のウイルス対策エンジンでまとめて検査できるサービス）で検査し、結果とファイルの指紋（SHA-256）を公開しています。ダウンロードしたファイルの指紋が一致すれば、途中で書き換えられていない本物だと確認できます。</p>
-  <p class="note">検査日：2026年12月5日（現行版：PC版 v0.11／Android版 v2.85）</p>
+  <p class="note">検査日：2026年12月6日（現行版：PC版 v0.13／Android版 v2.90）</p>
   <table class="fingerprints">
     <tr><th>ファイル</th><th>検査結果</th><th>SHA-256</th></tr>
     <tr>
-      <td>Android版 本編（v2.85）<br>circulation-firewall-android-store-2.85.zip</td>
-      <td>検出 0件（51エンジン中）</td>
-      <td><code class="hash">c196b8f68cffe4320f02041e43350658255ca45c224cf760e30af1a30559175a</code></td>
+      <td>Android版 本編（v2.90）<br>circulation-firewall-android-store-2.90.zip</td>
+      <td>検出 0件（未検出65エンジン／形式未対応8エンジン）</td>
+      <td><code class="hash">24b4b30f81aa220ab731f00e16355cd24fd3f3096388de0145342692d50ea384</code></td>
     </tr>
     <tr>
-      <td>PC版 本編 Linux（v0.11）<br>circulation-firewall-pc-linux-v0.11.zip</td>
+      <td>PC版 本編 Linux（v0.13）<br>circulation-firewall-pc-linux-v0.13.zip</td>
       <td>検出 0件（64エンジン中）</td>
-      <td><code class="hash">519b489ace86dda01209875ea36b434f61ca32f91a9b3fecdb7de35c209a6a73</code></td>
+      <td><code class="hash">175befbc33633d6e16992c357d3d1903c7ebfc5044a5da152388bf05774eaf7b</code></td>
     </tr>
     <tr>
-      <td>PC版 本編 Windows（v0.11）<br>circulation-firewall-pc-windows-v0.11.zip</td>
-      <td>検出 0件（64エンジン中）</td>
-      <td><code class="hash">739a95599148d5c5b868f1dcb24ae8b4497b5cb81b5a3538420351bb7fd9ee7b</code></td>
+      <td>PC版 本編 Windows（v0.13）<br>circulation-firewall-pc-windows-v0.13.zip</td>
+      <td>検出 1件（VBA32）</td>
+      <td><code class="hash">bc60865f01d64b97bb3ebc43ec1d837a3650e7adb9088622c11b07c515496833</code></td>
     </tr>
     <tr>
-      <td>PC版 本編 Mac（v0.11）<br>circulation-firewall-pc-mac-v0.11.zip</td>
-      <td>検出 0件（66エンジン中）</td>
-      <td><code class="hash">37060e7de4545cf6adfa6bc54303579a353027457813f108c9dc950f3665df44</code></td>
+      <td>PC版 本編 Mac（v0.13）<br>circulation-firewall-pc-mac-v0.13.zip</td>
+      <td>検出 0件（65エンジン中）</td>
+      <td><code class="hash">6e3390e039687c76c9f0cee59dbd5c010eb8051e43f7fa7a01ac4d63685942a6</code></td>
     </tr>
   </table>
-  <p class="note">※本体 exe 単体では、69エンジン中2エンジン（SecureAge／Skyhigh）が検出を付けています。zip のままでは検出 0件です。署名のない個人開発の実行ファイル（PyInstaller 製）への誤検出と考えており、各ベンダーへ誤検出の申告を行います。お試し版など他のファイルの指紋と結果ページへのリンクは、各商品の BOOTH ページに載せています。</p>
+  <p class="note">※Windows版の zip では VBA32 の1件でした。本体 exe 単体では、69エンジン中3エンジン（SecureAge／Skyhigh／Zillya）が検出を付けています。なお、前版 v0.12 の exe を同じ日に再解析したところ、v0.12 も3件（同じ3エンジン）になりました。ファイルの変更ではなく、エンジン側の判定基準の更新によるものと考えられます。署名のない個人開発の実行ファイル（PyInstaller 製）への誤検出と考えており、各ベンダーへ誤検出の申告を行います。お試し版など他のファイルの指紋と結果ページへのリンクは、各商品の BOOTH ページに載せています。</p>
 </section>
 
 <section>

@@ -37,6 +37,8 @@
 
 <section>
   <h2>News</h2>
+  <p>December 6, 2026: PC edition v0.13 and Android edition v2.90 are out — the watching eye now layers small signs through four tilings (kagome, Penrose, Cairo and Einstein), so attacks that arrive in swarms are harder to miss. The Android edition also gains a new dragon form, the snow-dancing white dragon. Year-end half-price sale until December 31. A free trial edition is available too. See the BOOTH product pages for details.</p>
+  <p>December 6, 2026: PC edition v0.12 is out — the omen "net" that links small signs together, the Clean-Up Operation that sorts suspicious files into bags for quarantine, and 500 dragon wisdom cards. Year-end half-price sale until December 31. A free trial edition is available too. See the BOOTH product pages for details.</p>
   <p>December 5, 2026: PC edition v0.11 is out — flood mode, faster containment of fast first strikes, fingerprint-verified update downloads, and shield packing. A free trial edition is available too. See the BOOTH product pages for details.</p>
   <p>December 4, 2026: A Microsoft Store edition of the PC version is in preparation. Developer registration and the app name reservation are complete, and the app will now be submitted for certification. Once released, the Store edition will install without unknown-publisher warnings. The BOOTH edition remains on sale as before.</p>
 </section>
@@ -78,31 +80,31 @@
 <section>
   <h2>Verification &amp; Fingerprints</h2>
   <p>Before release, every distributed file is scanned on VirusTotal (a service that checks a file with antivirus engines from around the world) and the results and the file's fingerprint (SHA-256) are published. If the fingerprint of the file you downloaded matches, you can be sure it is the genuine file, unchanged on the way.</p>
-  <p class="note">Checked on December 5, 2026 (current versions: PC v0.11 / Android v2.85)</p>
+  <p class="note">Checked on December 6, 2026 (current versions: PC v0.13 / Android v2.90)</p>
   <table class="fingerprints">
     <tr><th>File</th><th>Result</th><th>SHA-256</th></tr>
     <tr>
-      <td>Android edition, full (v2.85)<br>circulation-firewall-android-store-2.85.zip</td>
-      <td>0 detections (of 51 engines)</td>
-      <td><code class="hash">c196b8f68cffe4320f02041e43350658255ca45c224cf760e30af1a30559175a</code></td>
+      <td>Android edition, full (v2.90)<br>circulation-firewall-android-store-2.90.zip</td>
+      <td>0 detections (65 engines undetected / 8 unable to process the file type)</td>
+      <td><code class="hash">24b4b30f81aa220ab731f00e16355cd24fd3f3096388de0145342692d50ea384</code></td>
     </tr>
     <tr>
-      <td>PC edition, Linux (v0.11)<br>circulation-firewall-pc-linux-v0.11.zip</td>
+      <td>PC edition, Linux (v0.13)<br>circulation-firewall-pc-linux-v0.13.zip</td>
       <td>0 detections (of 64 engines)</td>
-      <td><code class="hash">519b489ace86dda01209875ea36b434f61ca32f91a9b3fecdb7de35c209a6a73</code></td>
+      <td><code class="hash">175befbc33633d6e16992c357d3d1903c7ebfc5044a5da152388bf05774eaf7b</code></td>
     </tr>
     <tr>
-      <td>PC edition, Windows (v0.11)<br>circulation-firewall-pc-windows-v0.11.zip</td>
-      <td>0 detections (of 64 engines)</td>
-      <td><code class="hash">739a95599148d5c5b868f1dcb24ae8b4497b5cb81b5a3538420351bb7fd9ee7b</code></td>
+      <td>PC edition, Windows (v0.13)<br>circulation-firewall-pc-windows-v0.13.zip</td>
+      <td>1 detection (VBA32)</td>
+      <td><code class="hash">bc60865f01d64b97bb3ebc43ec1d837a3650e7adb9088622c11b07c515496833</code></td>
     </tr>
     <tr>
-      <td>PC edition, Mac (v0.11)<br>circulation-firewall-pc-mac-v0.11.zip</td>
-      <td>0 detections (of 66 engines)</td>
-      <td><code class="hash">37060e7de4545cf6adfa6bc54303579a353027457813f108c9dc950f3665df44</code></td>
+      <td>PC edition, Mac (v0.13)<br>circulation-firewall-pc-mac-v0.13.zip</td>
+      <td>0 detections (of 65 engines)</td>
+      <td><code class="hash">6e3390e039687c76c9f0cee59dbd5c010eb8051e43f7fa7a01ac4d63685942a6</code></td>
     </tr>
   </table>
-  <p class="note">The Windows executable on its own is flagged by 2 of 69 engines (SecureAge / Skyhigh); the zip as distributed has 0 detections. This is believed to be a false positive on an unsigned, personally developed executable (built with PyInstaller), and false-positive reports are being filed with the vendors. Fingerprints and result-page links for the other files, including the free trials, are listed on each product's BOOTH page.</p>
+  <p class="note">On the Windows zip, VBA32 flagged it (1 engine). The executable on its own is flagged by 3 of 69 engines (SecureAge / Skyhigh / Zillya). Re-analysing the previous version v0.12's executable on the same day also gave 3 detections (the same 3 engines), so this appears to come from a change in the engines' criteria rather than in the file. These are believed to be false positives on an unsigned, personally developed executable (built with PyInstaller), and false-positive reports are being filed with the vendors. Fingerprints and result-page links for the other files, including the free trials, are listed on each product's BOOTH page.</p>
 </section>
 
 <section>
