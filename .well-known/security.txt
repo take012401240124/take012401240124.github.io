@@ -1,0 +1,4 @@
+Contact: mailto:muse-a6av@muse.ai
+Preferred-Languages: ja, en
+Expires: 2027-12-31T15:00:00.000Z
+Policy: https://take012401240124.github.io/security-policy.html
