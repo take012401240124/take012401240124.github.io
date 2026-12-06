@@ -1,0 +1,11 @@
+{
+  "booth": "https://kakuya.booth.pm/items/9230840",
+  "latest_code": 200,
+  "latest_name": "2.90",
+  "pc_download_url": "https://kakuya.booth.pm/items/9248425",
+  "pc_latest_code": 13,
+  "pc_latest_name": "0.13",
+  "pc_zip_sha256_linux": "175befbc33633d6e16992c357d3d1903c7ebfc5044a5da152388bf05774eaf7b",
+  "pc_zip_sha256_macos": "6e3390e039687c76c9f0cee59dbd5c010eb8051e43f7fa7a01ac4d63685942a6",
+  "pc_zip_sha256_windows": "bc60865f01d64b97bb3ebc43ec1d837a3650e7adb9088622c11b07c515496833"
+}
