@@ -60,6 +60,36 @@ header.hero p.shop {
   letter-spacing: 0.3em;
 }
 
+header.hero p.catch {
+  margin: 0.9rem 0 0;
+  font-size: 1.7rem;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+}
+
+header.hero p.lead {
+  margin: 0.5rem auto 0;
+  max-width: 34em;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+header.hero p.cta { margin: 1.3rem 0 0; }
+
+header.hero a.btn {
+  margin: 0.3rem 0.25rem 0;
+  padding: 0.65rem 1.4rem;
+  font-size: 1rem;
+}
+
+header.hero a.btn.sub {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+}
+
+header.hero a.btn.sub:hover { background: rgba(255, 255, 255, 0.15); }
+
 main {
   max-width: 760px;
   margin: 0 auto;
@@ -75,6 +105,42 @@ h2 {
   padding-bottom: 0.3rem;
   letter-spacing: 0.05em;
 }
+
+.quick {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.4rem 1.2rem 1rem;
+  margin-top: 2rem;
+}
+
+.quick ul {
+  margin: 0.6rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.quick li { margin: 0.45rem 0; }
+
+.tablewrap { overflow-x: auto; }
+
+table.compare {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  background: #fff;
+}
+
+table.compare th,
+table.compare td {
+  border: 1px solid var(--line);
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+table.compare tr:first-child th { background: var(--bamboo-light); }
+
+table.compare th:first-child { white-space: nowrap; }
 
 .words {
   background: var(--bamboo-light);
@@ -184,4 +250,13 @@ footer {
   color: var(--sea);
   font-size: 0.9rem;
   border-top: 1px solid var(--line);
+}
+
+@media (max-width: 560px) {
+  header.hero h1 { font-size: 1.55rem; }
+  header.hero p.catch { font-size: 1.35rem; }
+  header.hero img { max-height: 240px; }
+  table.compare { font-size: 0.85rem; }
+  table.compare th:first-child { white-space: normal; }
+  a.btn { padding: 0.55rem 1.1rem; }
 }
