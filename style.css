@@ -261,6 +261,13 @@ footer {
   border-top: 1px solid var(--line);
 }
 
+footer .invite-note {
+  font-size: 0.8rem;
+  opacity: 0.85;
+  max-width: 40rem;
+  margin: 0.8rem auto 0;
+}
+
 @media (max-width: 560px) {
   header.hero h1 { font-size: 1.55rem; }
   header.hero p.catch { font-size: 1.35rem; }
