@@ -261,6 +261,93 @@ footer {
   border-top: 1px solid var(--line);
 }
 
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.8rem;
+  margin-top: 2rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 1rem 0.9rem;
+  text-align: center;
+}
+
+.card .num {
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--bamboo-dark);
+  line-height: 1.2;
+}
+
+.card .num small { font-size: 1rem; }
+
+.card p {
+  margin: 0.4rem 0 0;
+  font-size: 0.88rem;
+  color: #55604c;
+  line-height: 1.6;
+}
+
+.orgbox {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  background: #fff;
+}
+
+.orgbox.center { text-align: center; }
+
+.orgbox.gold {
+  background: var(--bamboo-light);
+  border-color: var(--bamboo);
+}
+
+.orgbox p { margin: 0.3rem 0; }
+
+.orgbox .orgrole {
+  font-size: 0.85rem;
+  color: var(--sea);
+  letter-spacing: 0.15em;
+  margin: 0;
+}
+
+.orgbox .orgname {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: var(--bamboo-dark);
+  margin: 0.2rem 0;
+}
+
+.orgarrow {
+  text-align: center;
+  color: var(--bamboo);
+  font-size: 1.1rem;
+  margin: 0.4rem 0;
+}
+
+ul.members {
+  margin: 0.6rem 0 0;
+  padding-left: 1.2rem;
+}
+
+ul.members li { margin: 0.35rem 0; }
+
+ul.status {
+  list-style: none;
+  padding: 0;
+}
+
+ul.status li { margin: 0.5rem 0; }
+
+.dot-on {
+  color: var(--bamboo);
+  font-weight: bold;
+}
+
 footer .invite-note {
   font-size: 0.8rem;
   opacity: 0.85;
