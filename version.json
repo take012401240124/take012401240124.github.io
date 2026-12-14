@@ -1,12 +1,12 @@
 {
   "booth": "https://kakuya.booth.pm/items/9230840",
-  "latest_code": 224,
-  "latest_name": "3.14",
+  "latest_code": 225,
+  "latest_name": "3.15",
   "pc_download_url": "https://kakuya.booth.pm/items/9248425",
-  "pc_latest_code": 17,
-  "pc_latest_name": "0.17",
+  "pc_latest_code": 18,
+  "pc_latest_name": "0.18",
   "pc_update_sig": "mDPfAQBzffDG/dWnI4NhxUJrEM09i4Acz8Que8gIdSlR9WNMHxbeJdgA1lTcYjmFpgBV1KQYwJahsr7RqN7KAA==",
-  "pc_zip_sha256_linux": "9271a9994ae44f673891726ebb99ddfa7d7e9e323888b638a92790c74c9c9f76",
-  "pc_zip_sha256_macos": "55c925ad491f533732604c758e57acf78520cf936311e82d2ef45fe4523464a2",
-  "pc_zip_sha256_windows": "b20f27c158f819e6c41ff89165177cda7284d2ec5e6a4679369b1d7be8f6f8a8"
+  "pc_zip_sha256_linux": "4898a5dcd194e71cd50f39e71a55992eec8f3d21e29d2c0bfd8f72801993ad0c",
+  "pc_zip_sha256_macos": "b07d0745cd483cf3d4f2ead69ad6c247c401128f9f281862b710990da0964758",
+  "pc_zip_sha256_windows": "9d66169eaabda3d9751c9066b6fe865e4e9684316a51d1444777eb484d6647c2"
 }
