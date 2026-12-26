@@ -6,10 +6,23 @@
 <title>幡夜竹の里 ― 循環型ファイアウォール</title>
 <meta name="description" content="警告に疲れてファイアウォールを切ってしまう人へ。知らない通信は観察室で見て、危ない入口は閉じて守ります。記録は端末の中だけ。店頭最新版はAndroid製品版 v3.29（無料Lite v3.25）／PC v0.18、無料お試しあり。即座に全部を止めるものではなく、ウイルス対策の代わりでもありません。">
 <link rel="stylesheet" href="style.css">
+<script>
+(function () {
+  var here = "ja";
+  try {
+    var q = new URLSearchParams(location.search).get("lang");
+    if (q === "ja" || q === "en") localStorage.setItem("kakuya-lang", q);
+    var pref = localStorage.getItem("kakuya-lang");
+    var primary = ((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase();
+    var want = pref || (primary.indexOf("ja") === 0 ? "ja" : "en");
+    if (want !== here) location.replace("en.html" + location.hash);
+  } catch (e) { /* If storage is unavailable, keep the page that was opened. */ }
+})();
+</script>
 </head>
 <body>
 
-<nav class="langnav">日本語 | <a href="en.html">English</a></nav>
+<nav class="langnav"><a href="index.html?lang=ja" aria-current="page">日本語</a> | <a href="en.html?lang=en">English</a></nav>
 
 <header class="hero">
   <img src="ryujin.jpg" alt="青海波の上を泳ぐ守り龍">
@@ -20,9 +33,8 @@
     <p class="catch">守りたい。でも、切られると困る。その両方に答える、育つファイアウォール。</p>
     <p class="lead">知らない通信は切らずに観察し、記録し、覚えます。止めた理由は言葉で説明します。まずは無料で試せます。<br>怪しい通信先への接続を名簿と観察で見分け、大事なフォルダを書き換えの嵐から守る、育つ守り龍です。記録は端末の中だけ、外へは送りません。<br>買い切り・月額なし・更新無料。不具合があれば、こちらで対処します。即座に全部を止めるものではなく、ウイルス対策の代わりでもありません。</p>
     <p class="cta">
-      <a class="btn" href="https://kakuya.booth.pm/items/9245300">Androidで無料で試す（¥0）</a>
-      <a class="btn" href="https://kakuya.booth.pm/items/9248567">PCで無料で試す（¥0）</a>
-      <a class="btn" href="https://kakuya.booth.pm/items/9334313">不動環を無料で試す（¥0）</a>
+      <a class="btn" href="#early-access">無料でダウンロード（ログイン不要）</a>
+      <a class="btn" href="#early-access">Early Accessで感想を聞かせて</a>
       <a class="btn sub" href="#products">商品を見る</a>
       <a class="btn sub" href="pieces.html">失敗をピースにする無料の道具</a>
     </p>
@@ -41,6 +53,45 @@
     <li><strong>記録は端末の中だけ</strong> ― 観察も学習もあなたの端末の中で完結し、外へは送られません</li>
     <li><strong>買い切り・更新無料</strong> ― 月額料金はありません</li>
   </ul>
+</section>
+
+<section id="early-access" class="quick">
+  <h2>Early Access ― まず無料で、ログインなしで試せます</h2>
+  <p>信頼を先にしたいので、無料お試し版はアカウント登録もログインもなしで直接ダウンロードできます。下のリンクを押すだけです。BOOTHは製品版（全部300円・買い切り・更新無料）の店として残しますが、試すだけなら店のアカウントは要りません。</p>
+  <p>
+    <a class="btn" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-lite-store-3.25.zip">Android Lite v3.25（無料）</a>
+    <a class="btn" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-pc-trial-windows-v0.18.zip">PC Windows v0.18（無料）</a>
+    <a class="btn" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-pc-trial-mac-v0.18.zip">PC Mac v0.18（無料）</a>
+    <a class="btn" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-pc-trial-linux-v0.18.zip">PC Linux v0.18（無料）</a>
+  </p>
+  <p>
+    <a class="btn sub" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/fudokan-windows-v0.6-trial.zip">不動環 Windows v0.6（無料）</a>
+    <a class="btn sub" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/fudokan-mac-v0.6-trial.zip">不動環 Mac v0.6（無料）</a>
+    <a class="btn sub" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/fudokan-linux-v0.6-trial.zip">不動環 Linux v0.6（無料）</a>
+  </p>
+  <details>
+    <summary>ファイルの指紋（SHA-256）で照合する</summary>
+    <p class="note">ダウンロードしたファイルのSHA-256が下と一致すれば、配布した物と同じです。</p>
+    <div class="tablewrap"><table class="fingerprints">
+      <tr><th>ファイル</th><th>SHA-256</th></tr>
+      <tr><td><a href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-lite-store-3.25.zip">Android Lite v3.25</a><br><small>circulation-firewall-lite-store-3.25.zip · 68.4 MB</small></td><td><code class="hash">35d5537f7c241b5f20eea2f43af99b76d4dcba0bceb198647d957bab80fb609f</code></td></tr>
+      <tr><td><a href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-pc-trial-windows-v0.18.zip">PC Windows v0.18</a><br><small>circulation-firewall-pc-trial-windows-v0.18.zip · 94.8 MB</small></td><td><code class="hash">248092e3b1fa9566e00b2025377a8d0dde37d94506bda0cd60ee35473655ca67</code></td></tr>
+      <tr><td><a href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-pc-trial-mac-v0.18.zip">PC Mac v0.18</a><br><small>circulation-firewall-pc-trial-mac-v0.18.zip · 88.7 MB</small></td><td><code class="hash">645b63085bef26b1e443e597f198fe1bc942674d1baae355766618eae278bdc5</code></td></tr>
+      <tr><td><a href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-pc-trial-linux-v0.18.zip">PC Linux v0.18</a><br><small>circulation-firewall-pc-trial-linux-v0.18.zip · 96.1 MB</small></td><td><code class="hash">3438324d2b5c6bc32ecc2810690c66993aed03598718f5b5e210b427445e4246</code></td></tr>
+      <tr><td><a href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/fudokan-windows-v0.6-trial.zip">不動環 Windows v0.6</a><br><small>fudokan-windows-v0.6-trial.zip · 8.0 MB</small></td><td><code class="hash">7aec32b03bc0a53913ae57094df7fa0a7f1460a956aaa65d86cf6cfe78e045aa</code></td></tr>
+      <tr><td><a href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/fudokan-mac-v0.6-trial.zip">不動環 Mac v0.6</a><br><small>fudokan-mac-v0.6-trial.zip · 10.7 MB</small></td><td><code class="hash">73435d31a1108a0b956cf4bd7dc3d46d54f51e25d6da552cb41793fe18c43cad</code></td></tr>
+      <tr><td><a href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/fudokan-linux-v0.6-trial.zip">不動環 Linux v0.6</a><br><small>fudokan-linux-v0.6-trial.zip · 0.3 MB</small></td><td><code class="hash">b5ff0102f88d58403e07934d7c243fa49485dad6a74944683e4d7acdc2f5397c</code></td></tr>
+    </table></div>
+  </details>
+  <h3>感想を聞かせてください（任意です）</h3>
+  <p>まだ育ち始めたばかりのソフトです。開けたか、最初に止まった所はどこか、言葉や画面で分かりにくかった所を教えてもらえると、そのまま修理の材料になります。買う約束も、ほめる約束も要りません。</p>
+  <p>
+    <a class="btn" href="mailto:muse-a6av@muse.ai?subject=Early%20Access%20feedback">メールで感想を送る（ログイン不要）</a>
+    <a class="btn sub" href="https://github.com/take012401240124/take012401240124.github.io/issues/new?template=early-access.yml">GitHubで感想を書く（GitHub側でログイン）</a>
+  </p>
+  <p class="note">このサイト自体にアカウント制度はありません。Google・Appleログインはまだ用意しておらず、ダウンロードにも感想にも要りません。GitHubで書く場合は投稿が公開され、GitHubの名前と本文が見えます。個人情報は書かないでください。メールで送られた感想は返信と修理のためにだけ使い、消してほしい時は同じメールで知らせてください。言語の選択だけ、あなたのブラウザの中に覚えます（ブラウザのデータを消せば消えます）。</p>
+  <h3>お金のこと</h3>
+  <p>今は無料お試し版が無料、製品版は全部300円の買い切りで、月額はありません。将来、価格や有料の範囲を変える時は、変える前に理由と時期をこのページで知らせ、少しずつ進めます。急に有料へ切り替えて驚かせることはしません。</p>
 </section>
 
 <section>
@@ -64,6 +115,7 @@
 
 <section>
   <h2>お知らせ</h2>
+  <p>2026年12月27日：Early Accessを始めました。無料お試し版はログインなしで直接ダウンロードでき、指紋（SHA-256）も載せています。言語はブラウザに合わせて英語を既定にし、日本語の方は日本語ページへ案内します。手動で選んだ言語は覚えます。</p>
   <p>2026年12月23日：BOOTHの店頭は Android製品版・セット v3.29、無料Lite v3.25、PC版 v0.18 です。ソフトは全部300円、無料お試し版は無料のままです。商品説明と画像の価格表示も全部300円にそろえました。Microsoft StoreのPC版 v0.18（300円）は審査中で、審査が終わるまでは今のStore表示が残ります。</p>
   <p>2026年12月21日：店頭の最新版は Android版 v3.25、PC版 v0.18 です。ソフトは全部300円、無料お試し版は無料のままです。</p>
   <p>2026年12月20日：ソフトは全部300円にしました。無料お試し版は無料のままです。</p>
@@ -94,7 +146,7 @@
   </table>
   </div>
   <p>
-    <a class="btn" href="https://kakuya.booth.pm/items/9245300">無料お試し Lite を入れる</a>
+    <a class="btn" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-lite-store-3.25.zip">無料お試し Lite を直接ダウンロード</a>
     <a class="btn sub" href="https://kakuya.booth.pm/items/9230840">製品版を BOOTH で見る</a>
   </p>
 
@@ -109,13 +161,17 @@
   </table>
   </div>
   <p>
-    <a class="btn" href="https://kakuya.booth.pm/items/9248567">無料お試し版を入れる</a>
+    <a class="btn" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-pc-trial-windows-v0.18.zip">Windows版を直接ダウンロード</a>
+    <a class="btn" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-pc-trial-mac-v0.18.zip">Mac版</a>
+    <a class="btn" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-pc-trial-linux-v0.18.zip">Linux版</a>
     <a class="btn sub" href="https://kakuya.booth.pm/items/9248425">製品版を BOOTH で見る</a>
   </p>
   <h3>不動環 ― 切らないファイル番人</h3>
   <p>通信ではなく、ファイル側を守る番人です。怪しいファイルをいきなり消したり止めたりせず、受け止めて記録し、後から見返せる形で残します。</p>
   <p>
-    <a class="btn" href="https://kakuya.booth.pm/items/9334313">無料お試し版を入れる</a>
+    <a class="btn" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/fudokan-windows-v0.6-trial.zip">Windows版を直接ダウンロード</a>
+    <a class="btn" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/fudokan-mac-v0.6-trial.zip">Mac版</a>
+    <a class="btn" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/fudokan-linux-v0.6-trial.zip">Linux版</a>
     <a class="btn sub" href="https://kakuya.booth.pm/items/9315992">製品版を BOOTH で見る</a>
   </p>
   <p class="note">ソフトは全部300円です。無料お試し版は無料のままです。最新の価格は BOOTH の商品ページでご確認ください。</p>
@@ -128,7 +184,7 @@
     <h3>Android版</h3>
     <p>壁で遮断せず「消化・免疫記憶」で育つ、学習型ファイアウォール。知らない通信は観察室に取り込み、条件がそろうと自分の循環に迎え入れて、守り龍の世代が進みます。選んだフォルダを世代で守る「宝箱」（ファイルの盾）も入っています。対応は Android 8.0 以上。</p>
     <p><span class="price">¥300</span>（買い切り・更新無料）</p>
-    <a class="btn" href="https://kakuya.booth.pm/items/9245300">無料お試し Lite（¥0）</a>
+    <a class="btn" href="#early-access">無料お試し Lite（¥0・ログイン不要）</a>
     <a class="btn sub" href="https://kakuya.booth.pm/items/9230840">BOOTH で見る</a>
   </div>
 
@@ -136,7 +192,7 @@
     <h3>PC版（Windows / Mac / Linux）</h3>
     <p>通信の見張り（観察のみ）と、ファイルの盾「年輪で守る」が一つのソフトに入っています。選んだフォルダの中身を「年輪」として残し、大量の書き換えの嵐が来たら、無事だった年輪に戻せます。悪性ドメインの名簿（CERT Polska、同梱 127,916 件）は1日1回自動で新しくなります。</p>
     <p><span class="price">¥300</span>（買い切り・更新無料）</p>
-    <a class="btn" href="https://kakuya.booth.pm/items/9248567">無料お試し版（¥0）</a>
+    <a class="btn" href="#early-access">無料お試し版（¥0・ログイン不要）</a>
     <a class="btn sub" href="https://kakuya.booth.pm/items/9248425">BOOTH で見る</a>
     <a class="btn sub" href="https://apps.microsoft.com/detail/9N3SKTWSCT71">Microsoft Store版</a>
   </div>
@@ -145,7 +201,7 @@
     <h3>不動環 ― 切らないファイル番人</h3>
     <p>通信ではなく、ファイル側を見守る番人です。怪しいファイルをいきなり消したり止めたりせず、受け止めて記録し、後から見返せる形で残します。Windows / Mac / Linux 対応。</p>
     <p><span class="price">¥300</span>（買い切り・更新無料）</p>
-    <a class="btn" href="https://kakuya.booth.pm/items/9334313">無料お試し版（¥0）</a>
+    <a class="btn" href="#early-access">無料お試し版（¥0・ログイン不要）</a>
     <a class="btn sub" href="https://kakuya.booth.pm/items/9315992">BOOTH で見る</a>
     <a class="btn sub" href="https://apps.microsoft.com/detail/9PH3SHT5WC6C">Microsoft Store版</a>
   </div>
@@ -156,7 +212,7 @@
     <p><span class="price">各¥300</span>（2本セット ¥300、買い切り）</p>
     <a class="btn" href="https://kakuya.booth.pm/items/9349379">世界の出来事地図</a>
     <a class="btn sub" href="https://kakuya.booth.pm/items/9349408">不審な通信の観測地図</a>
-    <a class="btn sub" href="https://kakuya.booth.pm/items/9349440">2本セット（¥980）</a>
+    <a class="btn sub" href="https://kakuya.booth.pm/items/9349440">2本セット（¥300）</a>
   </div>
 
   <div class="product">

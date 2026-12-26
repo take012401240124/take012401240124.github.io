@@ -1,0 +1,41 @@
+name: Early Access feedback
+description: Tell us whether the software opened, where it stopped, and what was unclear. Please do not include personal information; this post is public.
+title: "[Early Access] "
+labels: ["early-access"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for trying it. No promise to buy and no promise to praise.
+        Please do not include personal information — this post is public.
+  - type: input
+    id: version
+    attributes:
+      label: Which edition and version?
+      placeholder: "Example: PC Windows v0.18 / Android Lite v3.25 / Fudokan v0.6"
+    validations:
+      required: true
+  - type: dropdown
+    id: opened
+    attributes:
+      label: Did the software open?
+      options:
+        - Yes, it opened
+        - No, it did not open
+        - It opened, then stopped
+    validations:
+      required: true
+  - type: textarea
+    id: stopped
+    attributes:
+      label: Where did it first stop, or what was unclear?
+      description: The screen, the words shown, and what you expected to happen.
+    validations:
+      required: false
+  - type: input
+    id: device
+    attributes:
+      label: Device and OS
+      placeholder: "Example: Windows 11 laptop / Android 14 phone"
+    validations:
+      required: false

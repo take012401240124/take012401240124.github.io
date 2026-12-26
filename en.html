@@ -6,10 +6,23 @@
 <title>Kakuya — Circulation Firewall</title>
 <meta name="description" content="For people tired of warnings who turn their firewall off. Unknown traffic is watched in an observation room, and dangerous entrances are closed. Records stay on your device. Store latest: Android full v3.29 (free Lite v3.25) / PC v0.18, free trial available. It does not stop everything at once and is not a replacement for antivirus software.">
 <link rel="stylesheet" href="style.css">
+<script>
+(function () {
+  var here = "en";
+  try {
+    var q = new URLSearchParams(location.search).get("lang");
+    if (q === "ja" || q === "en") localStorage.setItem("kakuya-lang", q);
+    var pref = localStorage.getItem("kakuya-lang");
+    var primary = ((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase();
+    var want = pref || (primary.indexOf("ja") === 0 ? "ja" : "en");
+    if (want !== here) location.replace("index.html" + location.hash);
+  } catch (e) { /* If storage is unavailable, keep the page that was opened. */ }
+})();
+</script>
 </head>
 <body>
 
-<nav class="langnav"><a href="index.html">日本語</a> | English</nav>
+<nav class="langnav"><a href="index.html?lang=ja">日本語</a> | <a href="en.html?lang=en" aria-current="page">English</a></nav>
 
 <header class="hero">
   <img src="ryujin.jpg" alt="A guardian dragon swimming over seigaiha waves">
@@ -20,9 +33,8 @@
     <p class="catch">A firewall that grows.</p>
     <p class="lead">For people tired of warnings who turn their firewall off.<br>Unknown traffic is watched in an observation room, and dangerous entrances are closed. Records stay on your device.<br>Free trial available. It does not stop everything at once and is not a replacement for antivirus software.</p>
     <p class="cta">
-      <a class="btn" href="https://kakuya.booth.pm/items/9245300">Try Android free (¥0)</a>
-      <a class="btn" href="https://kakuya.booth.pm/items/9248567">Try PC free (¥0)</a>
-      <a class="btn" href="https://kakuya.booth.pm/items/9334313">Try Fudokan free (¥0)</a>
+      <a class="btn" href="#early-access">Download free — no login</a>
+      <a class="btn" href="#early-access">Early Access feedback</a>
       <a class="btn sub" href="#products">See the products</a>
     </p>
   </div>
@@ -40,6 +52,45 @@
     <li><strong>Records stay on your device</strong> — observation and learning happen entirely inside your device; nothing is sent out</li>
     <li><strong>One-time purchase, free updates</strong> — no monthly fee</li>
   </ul>
+</section>
+
+<section id="early-access" class="quick">
+  <h2>Early Access — free first, no login to download</h2>
+  <p>Trust comes before money, so the free trials download directly: no account, no sign-in, just press a link. BOOTH remains the shop for the full editions (all ¥300, one-time, free updates), but you do not need a shop account just to try the software.</p>
+  <p>
+    <a class="btn" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-lite-store-3.25.zip">Android Lite v3.25 (free)</a>
+    <a class="btn" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-pc-trial-windows-v0.18.zip">PC Windows v0.18 (free)</a>
+    <a class="btn" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-pc-trial-mac-v0.18.zip">PC Mac v0.18 (free)</a>
+    <a class="btn" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-pc-trial-linux-v0.18.zip">PC Linux v0.18 (free)</a>
+  </p>
+  <p>
+    <a class="btn sub" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/fudokan-windows-v0.6-trial.zip">Fudokan Windows v0.6 (free)</a>
+    <a class="btn sub" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/fudokan-mac-v0.6-trial.zip">Fudokan Mac v0.6 (free)</a>
+    <a class="btn sub" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/fudokan-linux-v0.6-trial.zip">Fudokan Linux v0.6 (free)</a>
+  </p>
+  <details>
+    <summary>Check the file fingerprint (SHA-256)</summary>
+    <p class="note">If the SHA-256 of your download matches the value below, it is the file we published.</p>
+    <div class="tablewrap"><table class="fingerprints">
+      <tr><th>File</th><th>SHA-256</th></tr>
+      <tr><td><a href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-lite-store-3.25.zip">Android Lite v3.25</a><br><small>circulation-firewall-lite-store-3.25.zip · 68.4 MB</small></td><td><code class="hash">35d5537f7c241b5f20eea2f43af99b76d4dcba0bceb198647d957bab80fb609f</code></td></tr>
+      <tr><td><a href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-pc-trial-windows-v0.18.zip">PC Windows v0.18</a><br><small>circulation-firewall-pc-trial-windows-v0.18.zip · 94.8 MB</small></td><td><code class="hash">248092e3b1fa9566e00b2025377a8d0dde37d94506bda0cd60ee35473655ca67</code></td></tr>
+      <tr><td><a href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-pc-trial-mac-v0.18.zip">PC Mac v0.18</a><br><small>circulation-firewall-pc-trial-mac-v0.18.zip · 88.7 MB</small></td><td><code class="hash">645b63085bef26b1e443e597f198fe1bc942674d1baae355766618eae278bdc5</code></td></tr>
+      <tr><td><a href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-pc-trial-linux-v0.18.zip">PC Linux v0.18</a><br><small>circulation-firewall-pc-trial-linux-v0.18.zip · 96.1 MB</small></td><td><code class="hash">3438324d2b5c6bc32ecc2810690c66993aed03598718f5b5e210b427445e4246</code></td></tr>
+      <tr><td><a href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/fudokan-windows-v0.6-trial.zip">Fudokan Windows v0.6</a><br><small>fudokan-windows-v0.6-trial.zip · 8.0 MB</small></td><td><code class="hash">7aec32b03bc0a53913ae57094df7fa0a7f1460a956aaa65d86cf6cfe78e045aa</code></td></tr>
+      <tr><td><a href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/fudokan-mac-v0.6-trial.zip">Fudokan Mac v0.6</a><br><small>fudokan-mac-v0.6-trial.zip · 10.7 MB</small></td><td><code class="hash">73435d31a1108a0b956cf4bd7dc3d46d54f51e25d6da552cb41793fe18c43cad</code></td></tr>
+      <tr><td><a href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/fudokan-linux-v0.6-trial.zip">Fudokan Linux v0.6</a><br><small>fudokan-linux-v0.6-trial.zip · 0.3 MB</small></td><td><code class="hash">b5ff0102f88d58403e07934d7c243fa49485dad6a74944683e4d7acdc2f5397c</code></td></tr>
+    </table></div>
+  </details>
+  <h3>Tell us what happened (optional)</h3>
+  <p>This software is still young. Whether it opened, where it first stopped, and which words or screens were unclear — that is exactly the material repairs are made from. No promise to buy, and no promise to praise.</p>
+  <p>
+    <a class="btn" href="mailto:muse-a6av@muse.ai?subject=Early%20Access%20feedback">Send feedback by email (no login)</a>
+    <a class="btn sub" href="https://github.com/take012401240124/take012401240124.github.io/issues/new?template=early-access.yml">Write feedback on GitHub (sign-in on GitHub)</a>
+  </p>
+  <p class="note">This site has no account system of its own. Google and Apple sign-in are not offered yet, and neither downloading nor feedback needs them. A GitHub post is public: your GitHub name and text will be visible, so please do not include personal information. Email feedback is used only to reply and to repair the software; email us again if you want it deleted. Only your language choice is remembered, inside your own browser (clearing browser data removes it).</p>
+  <h3>About money</h3>
+  <p>Right now the trials are free and every full edition is ¥300, one-time, with no monthly fee. If prices or the paid scope ever change, we will explain the reason and the timing on this page before the change, and move gradually. No surprise switch to paid.</p>
 </section>
 
 <section>
@@ -66,6 +117,7 @@
 
 <section>
   <h2>News</h2>
+  <p>December 27, 2026: Early Access has started. The free trials now download directly with no login, with SHA-256 fingerprints published. English is the default language; Japanese browsers are guided to the Japanese page, and a language you choose yourself is remembered.</p>
   <p>December 23, 2026: On BOOTH, the Android full edition and set are v3.29, the free Lite is v3.25, and the PC edition is v0.18. All software is ¥300, and free trials remain free. Product descriptions and images now also show ¥300 throughout. The Microsoft Store PC v0.18 (¥300) is in certification; the current Store listing remains until certification finishes.</p>
   <p>December 21, 2026: The latest store versions are Android v3.25 and PC v0.18. All software is ¥300, and free trials remain free.</p>
   <p>December 20, 2026: All software is now ¥300. Free trials remain free.</p>
@@ -94,7 +146,7 @@
   </table>
   </div>
   <p>
-    <a class="btn" href="https://kakuya.booth.pm/items/9245300">Get the free Lite trial</a>
+    <a class="btn" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-lite-store-3.25.zip">Download the free Lite trial directly</a>
     <a class="btn sub" href="https://kakuya.booth.pm/items/9230840">Full edition on BOOTH</a>
   </p>
 
@@ -109,8 +161,17 @@
   </table>
   </div>
   <p>
-    <a class="btn" href="https://kakuya.booth.pm/items/9248567">Get the free trial</a>
+    <a class="btn" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-pc-trial-windows-v0.18.zip">Download for Windows</a>
+    <a class="btn" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-pc-trial-mac-v0.18.zip">Mac</a>
+    <a class="btn" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/circulation-firewall-pc-trial-linux-v0.18.zip">Linux</a>
     <a class="btn sub" href="https://kakuya.booth.pm/items/9248425">Full edition on BOOTH</a>
+  </p>
+  <h3>Fudokan — the file-side guardian</h3>
+  <p>
+    <a class="btn" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/fudokan-windows-v0.6-trial.zip">Download for Windows</a>
+    <a class="btn" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/fudokan-mac-v0.6-trial.zip">Mac</a>
+    <a class="btn" href="https://github.com/take012401240124/take012401240124.github.io/releases/download/early-access-2026-12-27/fudokan-linux-v0.6-trial.zip">Linux</a>
+    <a class="btn sub" href="https://kakuya.booth.pm/items/9315992">Full edition on BOOTH</a>
   </p>
   <p class="note">All software is ¥300. Free trials remain free. Please check the BOOTH product pages for the current prices.</p>
 </section>
@@ -123,7 +184,7 @@
     <p>A learning firewall that grows by "digestion and immune memory" instead of blocking behind a wall. Unknown traffic is taken into an observation chamber, and when the conditions are met it is welcomed into your own circulation — and the guardian dragon advances a generation. It also includes the "Treasure Box," a file shield that guards the folders you choose, generation by generation. Requires Android 8.0 or later.</p>
     <p><span class="price">¥300</span> (one-time purchase, free updates)</p>
     <a class="btn" href="https://kakuya.booth.pm/items/9230840">View on BOOTH</a>
-    <a class="btn sub" href="https://kakuya.booth.pm/items/9245300">Free Lite trial (¥0)</a>
+    <a class="btn sub" href="#early-access">Free Lite trial (¥0, no login)</a>
   </div>
 
   <div class="product">
@@ -131,7 +192,7 @@
     <p>Traffic watching (observation only) and a file shield — "guarded by growth rings" — in a single piece of software. The contents of the folders you choose are kept as "growth rings," and if a storm of mass rewriting ever comes, you can return to a ring that was still safe. The bundled list of malicious domains (CERT Polska, 127,916 entries) refreshes itself automatically once a day.</p>
     <p><span class="price">¥300</span> (one-time purchase, free updates)</p>
     <a class="btn" href="https://kakuya.booth.pm/items/9248425">View on BOOTH</a>
-    <a class="btn sub" href="https://kakuya.booth.pm/items/9248567">Free trial (¥0)</a>
+    <a class="btn sub" href="#early-access">Free trial (¥0, no login)</a>
     <a class="btn sub" href="https://apps.microsoft.com/detail/9N3SKTWSCT71">Microsoft Store edition</a>
   </div>
 
@@ -140,7 +201,7 @@
     <p>A guardian for files rather than traffic. Suspicious files are not deleted or stopped outright; they are received, recorded, and left in a form you can look back on later. For Windows, Mac and Linux.</p>
     <p><span class="price">¥300</span> (one-time purchase, free updates)</p>
     <a class="btn" href="https://kakuya.booth.pm/items/9315992">View on BOOTH</a>
-    <a class="btn sub" href="https://kakuya.booth.pm/items/9334313">Free trial (¥0)</a>
+    <a class="btn sub" href="#early-access">Free trial (¥0, no login)</a>
     <a class="btn sub" href="https://apps.microsoft.com/detail/9PH3SHT5WC6C">Microsoft Store edition</a>
   </div>
 
@@ -149,7 +210,7 @@
     <p>A world events map, a map of observed suspicious traffic (¥300 each, ¥300 for both), and small works: Space Card, Soundscape, and Museum Card (¥300 each).</p>
     <a class="btn" href="https://kakuya.booth.pm/items/9349379">World events map</a>
     <a class="btn sub" href="https://kakuya.booth.pm/items/9349408">Suspicious traffic map</a>
-    <a class="btn sub" href="https://kakuya.booth.pm/items/9349440">Both maps (¥980)</a>
+    <a class="btn sub" href="https://kakuya.booth.pm/items/9349440">Both maps (¥300)</a>
     <a class="btn sub" href="https://kakuya.booth.pm/items/9351419">Space Card</a>
     <a class="btn sub" href="https://kakuya.booth.pm/items/9351422">Soundscape</a>
     <a class="btn sub" href="https://kakuya.booth.pm/items/9351425">Museum Card</a>
