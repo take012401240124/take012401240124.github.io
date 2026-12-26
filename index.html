@@ -89,7 +89,63 @@
     <a class="btn" href="mailto:muse-a6av@muse.ai?subject=Early%20Access%20feedback">メールで感想を送る（ログイン不要）</a>
     <a class="btn sub" href="https://github.com/take012401240124/take012401240124.github.io/issues/new?template=early-access.yml">GitHubで感想を書く（GitHub側でログイン）</a>
   </p>
-  <p class="note">このサイト自体にアカウント制度はありません。Google・Appleログインはまだ用意しておらず、ダウンロードにも感想にも要りません。GitHubで書く場合は投稿が公開され、GitHubの名前と本文が見えます。個人情報は書かないでください。メールで送られた感想は返信と修理のためにだけ使い、消してほしい時は同じメールで知らせてください。言語の選択だけ、あなたのブラウザの中に覚えます（ブラウザのデータを消せば消えます）。</p>
+  <p class="note">このサイト自体にアカウント制度はありません。Googleログインは任意で、ダウンロードにも感想にも要りません。Appleログインはまだ用意していません。GitHubで書く場合は投稿が公開され、GitHubの名前と本文が見えます。個人情報は書かないでください。メールで送られた感想は返信と修理のためにだけ使い、消してほしい時は同じメールで知らせてください。言語の選択だけ、あなたのブラウザの中に覚えます（ブラウザのデータを消せば消えます）。</p>
+  <h3>Googleでログイン（任意です）</h3>
+  <p>ダウンロードにも感想にもログインは要りません。ログインすると、感想メールにあなたの名前とメールアドレスを添えられます。名前とメールはあなたのブラウザの中だけで扱い、このサイトのサーバーへ送ることはありません（このサイトにサーバーはありません）。</p>
+  <div id="g-signin"></div>
+  <p id="g-status" class="note" hidden></p>
+  <p id="g-actions" hidden>
+    <a class="btn" id="g-mail" href="mailto:muse-a6av@muse.ai?subject=Early%20Access%20feedback">名前を添えてメールで感想を送る</a>
+    <button class="btn sub" id="g-signout" type="button">ログアウト</button>
+  </p>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script>
+  (function () {
+    var CLIENT_ID = "992813149277-7f8qbu1paiq8v8ro6hqk5a5h4v4jbs6q.apps.googleusercontent.com";
+    function decodeJwt(t) {
+      var p = t.split(".")[1].replace(/-/g, "+").replace(/_/g, "/");
+      return JSON.parse(decodeURIComponent(escape(atob(p))));
+    }
+    function show(user) {
+      var st = document.getElementById("g-status");
+      var ac = document.getElementById("g-actions");
+      st.hidden = false; ac.hidden = false;
+      st.textContent = "こんにちは, " + (user.name || user.email || "") + (user.email ? " (" + user.email + ")" : "");
+      var body = encodeURIComponent("\n\n--\n" + (user.name || "") + "\n" + (user.email || ""));
+      document.getElementById("g-mail").href =
+        "mailto:muse-a6av@muse.ai?subject=Early%20Access%20feedback&body=" + body;
+      document.getElementById("g-signin").style.display = "none";
+    }
+    function hide() {
+      document.getElementById("g-status").hidden = true;
+      document.getElementById("g-actions").hidden = true;
+      document.getElementById("g-signin").style.display = "";
+      sessionStorage.removeItem("kakuya-google-user");
+    }
+    window.addEventListener("load", function () {
+      var saved = sessionStorage.getItem("kakuya-google-user");
+      if (saved) { try { show(JSON.parse(saved)); } catch (e) {} }
+      if (!window.google || !google.accounts) return;
+      google.accounts.id.initialize({
+        client_id: CLIENT_ID,
+        callback: function (resp) {
+          try {
+            var u = decodeJwt(resp.credential);
+            var user = { name: u.name || "", email: u.email || "" };
+            sessionStorage.setItem("kakuya-google-user", JSON.stringify(user));
+            show(user);
+          } catch (e) {}
+        }
+      });
+      google.accounts.id.renderButton(document.getElementById("g-signin"),
+        { theme: "outline", size: "large", shape: "pill" });
+      document.getElementById("g-signout").addEventListener("click", function () {
+        if (window.google && google.accounts) google.accounts.id.disableAutoSelect();
+        hide();
+      });
+    });
+  })();
+  </script>
   <h3>お金のこと</h3>
   <p>今は無料お試し版が無料、製品版は全部300円の買い切りで、月額はありません。将来、価格や有料の範囲を変える時は、変える前に理由と時期をこのページで知らせ、少しずつ進めます。急に有料へ切り替えて驚かせることはしません。</p>
 </section>

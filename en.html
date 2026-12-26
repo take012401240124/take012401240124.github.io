@@ -88,7 +88,63 @@
     <a class="btn" href="mailto:muse-a6av@muse.ai?subject=Early%20Access%20feedback">Send feedback by email (no login)</a>
     <a class="btn sub" href="https://github.com/take012401240124/take012401240124.github.io/issues/new?template=early-access.yml">Write feedback on GitHub (sign-in on GitHub)</a>
   </p>
-  <p class="note">This site has no account system of its own. Google and Apple sign-in are not offered yet, and neither downloading nor feedback needs them. A GitHub post is public: your GitHub name and text will be visible, so please do not include personal information. Email feedback is used only to reply and to repair the software; email us again if you want it deleted. Only your language choice is remembered, inside your own browser (clearing browser data removes it).</p>
+  <p class="note">This site has no account system of its own. Google sign-in is optional, and neither downloading nor feedback needs it. Apple sign-in is not offered yet. A GitHub post is public: your GitHub name and text will be visible, so please do not include personal information. Email feedback is used only to reply and to repair the software; email us again if you want it deleted. Only your language choice is remembered, inside your own browser (clearing browser data removes it).</p>
+  <h3>Sign in with Google (optional)</h3>
+  <p>Neither downloading nor feedback needs a login. If you sign in, your name and email can be attached to your feedback email. Your name and email stay inside your own browser and are never sent to a server of this site (this site has no server).</p>
+  <div id="g-signin"></div>
+  <p id="g-status" class="note" hidden></p>
+  <p id="g-actions" hidden>
+    <a class="btn" id="g-mail" href="mailto:muse-a6av@muse.ai?subject=Early%20Access%20feedback">Send feedback by email with my name attached</a>
+    <button class="btn sub" id="g-signout" type="button">Sign out</button>
+  </p>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script>
+  (function () {
+    var CLIENT_ID = "992813149277-7f8qbu1paiq8v8ro6hqk5a5h4v4jbs6q.apps.googleusercontent.com";
+    function decodeJwt(t) {
+      var p = t.split(".")[1].replace(/-/g, "+").replace(/_/g, "/");
+      return JSON.parse(decodeURIComponent(escape(atob(p))));
+    }
+    function show(user) {
+      var st = document.getElementById("g-status");
+      var ac = document.getElementById("g-actions");
+      st.hidden = false; ac.hidden = false;
+      st.textContent = "Hello, " + (user.name || user.email || "") + (user.email ? " (" + user.email + ")" : "");
+      var body = encodeURIComponent("\n\n--\n" + (user.name || "") + "\n" + (user.email || ""));
+      document.getElementById("g-mail").href =
+        "mailto:muse-a6av@muse.ai?subject=Early%20Access%20feedback&body=" + body;
+      document.getElementById("g-signin").style.display = "none";
+    }
+    function hide() {
+      document.getElementById("g-status").hidden = true;
+      document.getElementById("g-actions").hidden = true;
+      document.getElementById("g-signin").style.display = "";
+      sessionStorage.removeItem("kakuya-google-user");
+    }
+    window.addEventListener("load", function () {
+      var saved = sessionStorage.getItem("kakuya-google-user");
+      if (saved) { try { show(JSON.parse(saved)); } catch (e) {} }
+      if (!window.google || !google.accounts) return;
+      google.accounts.id.initialize({
+        client_id: CLIENT_ID,
+        callback: function (resp) {
+          try {
+            var u = decodeJwt(resp.credential);
+            var user = { name: u.name || "", email: u.email || "" };
+            sessionStorage.setItem("kakuya-google-user", JSON.stringify(user));
+            show(user);
+          } catch (e) {}
+        }
+      });
+      google.accounts.id.renderButton(document.getElementById("g-signin"),
+        { theme: "outline", size: "large", shape: "pill" });
+      document.getElementById("g-signout").addEventListener("click", function () {
+        if (window.google && google.accounts) google.accounts.id.disableAutoSelect();
+        hide();
+      });
+    });
+  })();
+  </script>
   <h3>About money</h3>
   <p>Right now the trials are free and every full edition is ¥300, one-time, with no monthly fee. If prices or the paid scope ever change, we will explain the reason and the timing on this page before the change, and move gradually. No surprise switch to paid.</p>
 </section>
